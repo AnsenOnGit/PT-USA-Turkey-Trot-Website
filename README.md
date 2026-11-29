@@ -1,5 +1,7 @@
 # PEER Teens USA Turkey Trot 2026 website
 
+The 2026 Turkey Trot took place on November 28, 2026. The site now shows only the fundraising results. The full pre-event site (event details, sign-up, donation pages, photos) is in the git history before the "Switch site to results-only" commit.
+
 The website source is this repository. The live site is:
 
 https://turkeytrot.peerteens.workers.dev/
@@ -10,9 +12,9 @@ The repository is connected to the live site, so commits to the deployed branch 
 
 | File | Purpose |
 |---|---|
-| `index.html` | Main event page, event information, progress bars, photos, sponsors, and links to the project guide |
-| `projects.html` | Dedicated page with all eight project descriptions, fundraising goals, donation instructions, project-specific donate buttons, and RoundUp information |
-| `progress.json` | Fundraising totals used by the overall and eight project progress bars |
+| `index.html` | Results page: total raised and the amount raised for each of the eight projects |
+| `projects.html` | Redirects to `index.html` (the event is over; kept so old links still work). The pre-event version is in git history |
+| `progress.json` | Fallback fundraising totals, saved from the Google Sheets feed on 2026-11-28 |
 | `images/peer-teens-usa-logo.jpg` | PEER Teens USA logo |
 
 ## Google Sheets progress connection
