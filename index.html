@@ -37,7 +37,29 @@
 
     /* Header */
     .header { border-bottom: 1px solid #dddddd; padding: 10px 0; }
+    .header .page { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .header img { height: 48px; display: block; }
+    .header .button { margin: 0; padding: 8px 16px; }
+
+    /* Buttons */
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+      margin: 8px 8px 0 0;
+      border-radius: 4px;
+      background: #c45100;
+      color: #ffffff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .button.green { background: #2e7d32; }
+    .button.secondary { background: #ffffff; border: 1px solid #2e7d32; color: #2e7d32; }
+
+    /* Donate and RoundUp */
+    .support { padding: 32px 0 40px; border-top: 1px solid #dddddd; }
+    .support-box { background: #f4f4f4; border: 1px solid #dddddd; border-radius: 6px; padding: 22px; margin-bottom: 20px; }
+    .support-box p { margin: 0 0 10px; }
+    .fine-print { color: #666666; font-size: 15px; }
 
     /* Banner photo */
     .banner { display: block; width: 100%; height: 280px; object-fit: cover; }
@@ -84,6 +106,7 @@
   <div class="header">
     <div class="page">
       <img src="images/peer-teens-usa-logo.jpg" alt="PEER Teens USA">
+      <a class="button" href="#donate">Donate</a>
     </div>
   </div>
 
@@ -111,6 +134,23 @@
 
       <h2>By project</h2>
       <div class="project-progress-list" id="project-progress-list"></div>
+    </section>
+
+    <!-- ===================== DONATE AND ROUNDUP ===================== -->
+    <section class="support">
+      <div class="support-box" id="donate">
+        <h2>Donate</h2>
+        <p>You can still give to any of the eight projects. At the end of the donation form, choose your project from the dropdown under <strong>&ldquo;Please direct my 2026 Turkey Trot donation to...&rdquo;</strong></p>
+        <p class="fine-print">The form accepts credit cards, bank accounts, and Google Pay.</p>
+        <a class="button" href="https://crm.bloomerang.co/HostedDonation?ApiKey=pub_6b7be5e8-ab87-11f1-92d9-02ffcc373943&amp;WidgetId=3356672" target="_blank" rel="noopener">Donate today</a>
+      </div>
+
+      <div class="support-box" id="roundup">
+        <h2>Round up your purchases for PEER Servants</h2>
+        <p>RoundUp adds the spare change from your Visa or Mastercard purchases to a monthly donation. All RoundUp donations support PEER Servants' Food/Water Security partners.</p>
+        <a class="button secondary" href="https://www.roundup.org/pages/faqs" target="_blank" rel="noopener">Learn more</a>
+        <a class="button green" href="https://www.roundup.org/nonprofits/peer-servants-ma-woburn-8w972hy" target="_blank" rel="noopener">Sign up</a>
+      </div>
     </section>
 
   </div>
