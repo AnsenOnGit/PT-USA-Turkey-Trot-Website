@@ -37,7 +37,34 @@
 
     /* Header */
     .header { border-bottom: 1px solid #dddddd; padding: 10px 0; }
+    .header .page { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .header img { height: 48px; display: block; }
+    .header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+    .header nav a { color: #333333; text-decoration: none; font-weight: 600; margin: 0; }
+    .header nav a.button { color: #ffffff; padding: 8px 16px; margin: 0; }
+
+    /* Buttons */
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+      margin: 8px 8px 0 0;
+      border-radius: 4px;
+      background: #c45100;
+      color: #ffffff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .button.green { background: #2e7d32; }
+    .button.secondary { background: #ffffff; border: 1px solid #2e7d32; color: #2e7d32; }
+
+    /* Donate and RoundUp (same as the pre-event site) */
+    .results-footer { margin-top: 22px; }
+    .results-footer .button { margin: 0; }
+    section.contribute { padding: 36px 0; border-top: 1px solid #dddddd; }
+    .roundup-box { background: #f4f4f4; border: 1px solid #dddddd; padding: 20px; border-radius: 6px; }
+    .roundup-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .roundup-actions .button { margin: 0; }
+    .donate-reminder { background: #f4f4f4; border: 1px solid #dddddd; padding: 20px; text-align: center; margin: 24px 0 40px; }
 
     /* Banner photo */
     .banner { display: block; width: 100%; height: 280px; object-fit: cover; }
@@ -84,6 +111,11 @@
   <div class="header">
     <div class="page">
       <img src="images/peer-teens-usa-logo.jpg" alt="PEER Teens USA">
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a class="button" href="projects.html">Donate</a>
+      </nav>
     </div>
   </div>
 
@@ -93,7 +125,7 @@
 
     <h1>5th Annual PEER Teens USA Turkey Trot 2026: Results</h1>
     <p class="event-info">Saturday, November 28, 2026 &middot; High Rock Mill Cafe, Arlington, MA</p>
-    <p class="thanks">Thank you to everyone who ran, walked, volunteered, and donated. Funds raised support PEER Servants partners' food and water security projects.</p>
+    <p class="thanks">Thank you to everyone who ran, walked, volunteered, and donated! Here's our current progress:</p>
 
     <!-- ===================== RESULTS ===================== -->
     <!-- Totals come from the published Google Sheets feed in progress-data.js,
@@ -111,7 +143,30 @@
 
       <h2>By project</h2>
       <div class="project-progress-list" id="project-progress-list"></div>
+      <div class="results-footer">
+        <a class="button green" href="projects.html">Learn more</a>
+      </div>
     </section>
+
+    <!-- ===================== ROUNDUP ===================== -->
+    <section id="roundup" class="contribute">
+      <div class="roundup-box">
+        <h2>Round up your purchases for PEER Servants</h2>
+        <p>RoundUp adds the spare change from your Visa or Mastercard purchases to a monthly donation. All RoundUp donations support PEER Servants' Food/Water Security partners.</p>
+        <div class="roundup-actions">
+          <a class="button secondary" href="https://www.roundup.org/pages/faqs" target="_blank" rel="noopener">Learn more</a>
+          <a class="button green" href="https://www.roundup.org/nonprofits/peer-servants-ma-woburn-8w972hy" target="_blank" rel="noopener">Sign up</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DONATE REMINDER ===================== -->
+    <div class="donate-reminder">
+      <h2>Missed the Turkey Trot? You can still help.</h2>
+      <p>Your donation supports food and water projects with PEER Servants partners around the world.</p>
+      <p>Visit the project guide to learn about the eight causes and choose where your gift should go.</p>
+      <a class="button" href="projects.html">Explore projects &amp; donate</a>
+    </div>
 
   </div>
 
