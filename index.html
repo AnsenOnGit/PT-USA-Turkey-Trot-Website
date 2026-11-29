@@ -5,24 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Needed so the Google Photos pictures show up. Don't remove. -->
   <meta name="referrer" content="no-referrer">
-  <title>5th Annual PEER Teens USA Turkey Trot 2026</title>
-  <meta name="description" content="Join the 5th Annual PEER Teens USA Turkey Trot on Saturday, November 28, 2026 for a 5K, 2.5K, or kids race supporting global food and water security.">
+  <title>5th Annual PEER Teens USA Turkey Trot 2026 Results</title>
+  <meta name="description" content="Fundraising results from the 5th Annual PEER Teens USA Turkey Trot, held Saturday, November 28, 2026, supporting global food and water security.">
 
   <!-- Link preview when the site is shared in texts, email, or social media -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://turkeytrot.peerteens.workers.dev/">
-  <meta property="og:title" content="5th Annual PEER Teens USA Turkey Trot 2026">
-  <meta property="og:description" content="Saturday, November 28 at The Mill Café in Arlington. Run, walk, or donate to support global food and water security.">
+  <meta property="og:title" content="5th Annual PEER Teens USA Turkey Trot 2026 Results">
+  <meta property="og:description" content="See how much the 2026 Turkey Trot raised for global food and water security projects.">
   <meta property="og:image" content="https://lh3.googleusercontent.com/pw/AP1GczNA2zaAZ9WYFe6_lHBcEBRNDxaEujzj1FM9OOBoMqComFAwtEYm2Ph7lDcdcYCzB7Mvai_Ds6J81UqtE0Xc6_4q2Jm1YCAxzRwp4hVdvJcHMIPUyq4=w1200-h630-c">
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Browser tab icon: green square with "PT" -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%232e7d32'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='bold' font-size='15' fill='white' text-anchor='middle'%3EPT%3C/text%3E%3C/svg%3E">
-
-  <!-- Main-page Donate buttons send visitors to projects.html for project details and giving instructions. -->
-  <script>
-    var DONATION_PAGE = "projects.html";
-  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -42,14 +37,7 @@
 
     /* Header */
     .header { border-bottom: 1px solid #dddddd; padding: 10px 0; }
-    .header .page { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .header img { height: 48px; display: block; }
-    .header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
-    .header nav a { color: #333333; text-decoration: none; font-weight: 600; margin: 0; }
-    .header nav a.nav-cta { color: #ffffff; padding: 8px 16px; border-radius: 4px; margin: 0; }
-    .header nav a.nav-signup { background: #2e7d32; }
-    .header nav a.nav-donate { background: #c45100; }
-    @media (max-width: 600px) { .header nav a.hide-on-phone { display: none; } }
 
     /* Banner photo */
     .banner { display: block; width: 100%; height: 280px; object-fit: cover; }
@@ -57,96 +45,37 @@
     h1, h2 { font-family: Lora, Georgia, serif; font-weight: 600; color: #2e7d32; line-height: 1.25; }
     h1 { font-size: 36px; margin: 28px 0 8px; }
     h2 { font-size: 26px; margin: 0 0 12px; }
-    section { padding: 36px 0; border-bottom: 1px solid #dddddd; }
 
-    .event-info { font-size: 19px; }
-    .event-info p { margin: 4px 0; }
-    .small-link { font-size: 15px; margin-left: 6px; white-space: nowrap; }
-    .countdown { font-size: 18px; font-weight: bold; color: #c45100; margin: 0 0 12px; }
+    .event-info { font-size: 19px; color: #555555; margin: 0 0 8px; }
+    .thanks { max-width: 700px; font-size: 19px; margin: 12px 0 0; }
 
-    .share-button {
-      padding: 8px 16px; border: 1px solid #999999; border-radius: 4px;
-      background: #ffffff; color: #333333; font-weight: 600; font-size: 16px;
-      font-family: inherit; cursor: pointer;
-    }
-    .donate-reminder { background: #f4f4f4; border: 1px solid #dddddd; padding: 20px; text-align: center; margin: 24px 0 40px; }
-
-    /* Buttons */
-    .button {
-      display: inline-block;
-      padding: 12px 22px;
-      margin: 8px 8px 0 0;
-      border-radius: 4px;
-      background: #c45100;
-      color: #ffffff;
-      font-weight: bold;
-      text-decoration: none;
-    }
-    .button.green { background: #2e7d32; }
-    .button.soon { background: #aaaaaa; cursor: default; }
-    .donate-soon { font-weight: bold; color: #c45100; }
-
-    /* Event introduction */
-    .event-description { max-width: 700px; font-size: 19px; margin: 18px 0 10px; }
-    .hero-actions { margin: 14px 0 8px; }
-    /* Simple fundraising bars */
-    .wide-progress { width: calc(100% + 40px); margin-left: -20px; padding: 32px 26px; }
-    .progress-box { background: #ffffff; border: 0; padding: 0; }
-    .fundraising-title { font-size: 32px; margin: 0 0 22px; }
-    .overall-goal-title { font-family: Lora, Georgia, serif; color: #333333; font-size: 24px; }
-    .overall-progress { margin-bottom: 24px; }
+    /* Results */
+    .results { padding: 32px 0 40px; }
+    .overall-total { font-family: Lora, Georgia, serif; color: #333333; font-size: 44px; line-height: 1.1; margin: 0; }
+    .overall-sub { color: #555555; font-size: 19px; margin: 4px 0 0; }
+    .overall-progress { margin-bottom: 32px; }
     .progress-outer { position: relative; background: #e8e8e8; height: 18px; margin: 14px 0 7px; border-radius: 999px; overflow: visible; }
     .progress-inner { position: relative; z-index: 1; background: #2e7d32; height: 18px; width: 0; border-radius: 999px 0 0 999px; }
     .progress-inner.is-near-end { border-radius: 999px; }
     .progress-marker { position: absolute; z-index: 2; top: -5px; left: 0; width: 3px; height: 28px; background: #333333; border-radius: 2px; transform: translateX(-50%); }
-    .overall-track { border-radius: 999px; height: 18px; }
     .bar-labels { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: #555555; font-size: 14px; }
     .bar-labels span:last-child { text-align: right; font-weight: 600; }
-    .meter-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; }
-    .project-progress-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 34px; }
+    .project-progress-list { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 34px; }
     .project-meter { padding: 2px 0; }
+    .project-meter .country { color: #777777; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
     .project-meter h3 { color: #333333; font-family: "Source Sans 3", Arial, sans-serif; font-size: 19px; font-weight: 700; line-height: 1.25; margin: 0; }
-    .project-meter .progress-outer { height: 11px; margin: 8px 0 6px; border-radius: 999px; overflow: visible; }
-    .project-meter .progress-inner { height: 11px; border-radius: 999px 0 0 999px; }
-    .project-meter .progress-inner.is-near-end { border-radius: 999px; }
+    .project-meter .progress-outer { height: 11px; margin: 8px 0 6px; }
+    .project-meter .progress-inner { height: 11px; }
     .project-meter .progress-marker { top: -4px; height: 19px; width: 2px; }
-    .project-meter .bar-labels { font-size: 12px; }
-    .progress-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
-    .progress-caption { color: #777777; font-size: 14px; margin: 0; }
-    .progress-footer .button { margin: 0; }
-    .roundup-box { background: #f4f4f4; border: 1px solid #dddddd; padding: 20px; border-radius: 6px; }
-    .roundup-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-    .roundup-actions .button { margin: 0; }
-    .button.secondary { background: #ffffff; border: 1px solid #2e7d32; color: #2e7d32; }
+    .project-meter .bar-labels { font-size: 13px; }
+    .progress-caption { color: #777777; font-size: 14px; margin: 24px 0 0; }
     @media (max-width: 600px) {
-      .project-progress-list { grid-template-columns: 1fr; gap: 12px; }
-      .wide-progress { width: calc(100% + 40px); padding: 26px 18px; }
-      .fundraising-title { font-size: 28px; }
-      .overall-goal-title { font-size: 21px; }
+      .project-progress-list { grid-template-columns: 1fr; gap: 14px; }
+      .overall-total { font-size: 36px; }
+      .banner { height: 200px; }
     }
 
-    /* Photo carousel */
-    .year { display: none; }  /* photo lists are read by the script below */
-    .year-bar { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
-    .year-bar button {
-      padding: 8px 16px; border: 1px solid #2e7d32; background: #ffffff; color: #2e7d32;
-      font-size: 16px; font-family: inherit; border-radius: 4px; cursor: pointer;
-    }
-    .year-bar button.selected { background: #2e7d32; color: #ffffff; font-weight: bold; }
-    .slide-area { position: relative; background: #f4f4f4; border-radius: 6px; overflow: hidden; }
-    .slide-area img { display: block; width: 100%; height: 420px; object-fit: contain; }
-    .arrow {
-      position: absolute; top: 50%; transform: translateY(-50%);
-      width: 44px; height: 44px; border: none; border-radius: 4px;
-      background: rgba(0, 0, 0, 0.5); color: #ffffff; font-size: 30px; line-height: 40px; cursor: pointer;
-    }
-    .arrow.left { left: 8px; }
-    .arrow.right { right: 8px; }
-    .counter { text-align: center; color: #777777; margin: 6px 0 0; }
-    @media (max-width: 600px) { .slide-area img { height: 260px; } }
-
-    footer { background: #f4f4f4; border-top: 1px solid #dddddd; color: #666666; font-size: 16px; padding: 24px 0 32px; margin-top: 24px; }
-    footer .page { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    footer { background: #f4f4f4; border-top: 1px solid #dddddd; color: #666666; font-size: 16px; padding: 24px 0 32px; }
     footer a { color: #333333; margin-right: 16px; }
   </style>
 </head>
@@ -154,230 +83,111 @@
 
   <div class="header">
     <div class="page">
-      <a href="#"><img src="images/peer-teens-usa-logo.jpg" alt="PEER Teens USA"></a>
-      <nav aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a class="button nav-cta nav-signup" href="https://docs.google.com/forms/d/e/1FAIpQLSfY4-wVAg-yVqPMcsr4vxdL5aieG5F9ZhwUXPD4k83_LzpMjA/viewform" target="_blank" rel="noopener">Sign Up</a>
-        <a class="button nav-cta nav-donate donate-link" href="projects.html">Donate</a>
-      </nav>
+      <img src="images/peer-teens-usa-logo.jpg" alt="PEER Teens USA">
     </div>
   </div>
 
-  <img class="banner" src="https://lh3.googleusercontent.com/pw/AP1GczNA2zaAZ9WYFe6_lHBcEBRNDxaEujzj1FM9OOBoMqComFAwtEYm2Ph7lDcdcYCzB7Mvai_Ds6J81UqtE0Xc6_4q2Jm1YCAxzRwp4hVdvJcHMIPUyq4=w1600" alt="Trotters at the start of the 2024 Turkey Trot">
+  <img class="banner" src="https://lh3.googleusercontent.com/pw/AP1GczNA2zaAZ9WYFe6_lHBcEBRNDxaEujzj1FM9OOBoMqComFAwtEYm2Ph7lDcdcYCzB7Mvai_Ds6J81UqtE0Xc6_4q2Jm1YCAxzRwp4hVdvJcHMIPUyq4=w1600" alt="Trotters at the start of a past Turkey Trot">
 
   <div class="page">
 
-    <!-- ===================== EVENT DETAILS (edit here) ===================== -->
-    <h1>5th Annual PEER Teens USA Turkey Trot 2026</h1>
-    <p class="countdown" id="countdown"></p>
-    <div class="event-info">
-      <!-- "Add to calendar" times: dates=STARTDATE T START / ENDDATE T END (24-hour clock, Eastern time).
-           9:00am-11:00am on Nov 28, 2026 is dates=20261128T090000/20261128T110000 -->
-      <p><b>When:</b> Saturday, November 28, 2026, 9:00 to 11:00 AM
-        <a class="small-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=PEER+Teens+USA+Turkey+Trot&dates=20261128T090000/20261128T110000&ctz=America/New_York&location=High+Rock+Mill+Cafe,+Arlington,+MA&details=5K+race,+fun+run,+or+walk+for+global+food+and+water+security.+https://turkeytrot.peerteens.workers.dev/" target="_blank">Add to calendar</a></p>
-      <p><b>Where:</b> High Rock Mill Cafe, Arlington, MA
-        <a class="small-link" href="https://www.google.com/maps/search/?api=1&query=High+Rock+Mill+Cafe+Arlington+MA" target="_blank">Get directions</a></p>
-      <p><b>Events:</b> 5K, 2.5K, and kids race</p>
+    <h1>5th Annual PEER Teens USA Turkey Trot 2026: Results</h1>
+    <p class="event-info">Saturday, November 28, 2026 &middot; High Rock Mill Cafe, Arlington, MA</p>
+    <p class="thanks">Thank you to everyone who ran, walked, volunteered, and donated. Funds raised support PEER Servants partners' food and water security projects.</p>
 
-    </div>
-    <div id="event-description" class="event-description">
-      <p>Come join us for a 5K, a 2.5K, or the kids race! We'll meet at High Rock Mill Cafe on Saturday, November 28, from 9 to 11 AM. Walkers are welcome too.</p>
-    </div>
-    <div id="register" class="hero-actions">
-      <a class="button donate-link" href="projects.html">Donate</a>
-      <a class="button green" href="https://docs.google.com/forms/d/e/1FAIpQLSfY4-wVAg-yVqPMcsr4vxdL5aieG5F9ZhwUXPD4k83_LzpMjA/viewform" target="_blank" rel="noopener">Register</a>
-    </div>
-
-
-    <!-- ===================== FUNDRAISING PROGRESS ===================== -->
-    <section id="progress" class="wide-progress">
-      <div class="progress-box">
-        <h2 class="fundraising-title">Fundraising goals</h2>
-        <div class="overall-progress">
-          <div class="meter-head"><strong class="overall-goal-title">Overall goal: $14,694</strong></div>
-          <div class="progress-outer overall-track" role="progressbar" aria-label="Overall fundraising progress" aria-valuemin="0" aria-valuemax="14694" aria-valuenow="0">
-            <div class="progress-inner" id="overall-bar"></div>
-            <span class="progress-marker" id="overall-marker" aria-hidden="true"></span>
-          </div>
-          <div class="bar-labels">
-            <span id="overall-progress-text" aria-live="polite">Raised: not posted yet</span>
-            <span>Goal: $14,694</span>
-          </div>
-        </div>
-        <div class="project-progress-list" id="project-progress-list" aria-live="polite"></div>
-        <div class="progress-footer">
-          <span class="progress-caption">We update the totals each day.</span>
-          <a class="button green" href="projects.html">Learn more</a>
+    <!-- ===================== RESULTS ===================== -->
+    <!-- Totals come from the published Google Sheets feed in progress-data.js,
+         falling back to progress.json if the feed can't be loaded. -->
+    <section id="results" class="results">
+      <h2>Total raised</h2>
+      <div class="overall-progress">
+        <p class="overall-total" id="overall-total">&nbsp;</p>
+        <p class="overall-sub" id="overall-sub">Loading results&hellip;</p>
+        <div class="progress-outer" role="progressbar" aria-label="Overall amount raised" aria-valuemin="0" aria-valuemax="14694" aria-valuenow="0">
+          <div class="progress-inner" id="overall-bar"></div>
+          <span class="progress-marker" id="overall-marker" aria-hidden="true"></span>
         </div>
       </div>
+
+      <h2>By project</h2>
+      <div class="project-progress-list" id="project-progress-list"></div>
     </section>
-
-        <!-- ===================== ROUNDUP ===================== -->
-    <section id="roundup">
-      <div class="roundup-box">
-        <h2>Round up your purchases for PEER Servants</h2>
-        <p>RoundUp adds the spare change from your Visa or Mastercard purchases to a monthly donation. All RoundUp donations support PEER Servants' Food/Water Security partners.</p>
-        <div class="roundup-actions">
-          <a class="button secondary" href="https://www.roundup.org/pages/faqs" target="_blank" rel="noopener">Learn more</a>
-          <a class="button green" href="https://www.roundup.org/nonprofits/peer-servants-ma-woburn-8w972hy" target="_blank" rel="noopener">Sign up</a>
-        </div>
-      </div>
-    </section>
-
-
-
-        <!-- ===================== PHOTOS ===================== -->
-    <!-- Each year is one <div class="year" data-year="...">. To add a photo, copy an <img> line
-         and change the address (keep "=w1200" at the end). To add a new year, copy a whole
-         year block, change data-year, and put it at the top. -->
-    <section id="photos">
-      <h2>Photos from past Turkey Trots</h2>
-
-      <div class="carousel">
-        <div class="year-bar" id="year-bar"></div>
-        <div class="slide-area">
-          <button class="arrow left" id="prev" aria-label="Previous photo">&lsaquo;</button>
-          <a id="slide-link" href="#" target="_blank"><img id="slide" src="" alt=""></a>
-          <button class="arrow right" id="next" aria-label="Next photo">&rsaquo;</button>
-        </div>
-        <p class="counter" id="counter"></p>
-      </div>
-
-      <div class="year" data-year="2025">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczMjQA02Rcw92i9uSFRKhITeesBj5YldRLaQ1Rx2qKHRqm9kZSPMGSQKsjfVsZumdxu3cVqDuidZj4CYF9GQDc478gL8rX13kb93ObsvzfEj2KjSjZs8=w1200" alt="Trotters heading out in 2025">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczPtKfsXaPP8jA1djvIyMGdd4N2T5mWP98fBd7r9kkuj8Px6qtKb-rdoVxHjesY6WVI8prtgp4EDwbnB9BJuj1c4WNGdYeBFx8rNCScsprh-IuC-66Mg=w1200" alt="Group walking the 2025 route">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczM_7PvlkF2ZDWC_pBBctssvHr_PATteWwLATrE0_2F13oueMVqb4DTFZWR6CiWqPewIDSLt_mXIhZtDExyC7wlHK6Np2KooFk_9_Il-V6yR1opyZwSl=w1200" alt="Participants outside in 2025">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczNui_Ia8c0atrSximnB8FefU39p_qdhX3Jcuqy8tOZSUdqW-2lTOixsZHVlH9Zksl6YdwAv_g7dDtnvVB9LKQw8GLZ0fE4-_o-SW6I4VRdYNXP_SQ3W=w1200" alt="Runners on the trail in 2025">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczMYfWsnPxGHYXXnBsBDS1LloxqvBS7RKfZ5i2SJVfikdheUp63-8HeCpCCOtvfe7XeTGBOYxEXJ1VW3PWE668KCWqDJOnLxtlTUbey2IwvH8uOIpcjP=w1200" alt="Opening talk in 2025">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczPqekbcBrfQMNrIMcINiRXkMTeHKRwt1G06Ki1dEQwzl2snRyHxwD7r1euT4uSxiYdJhcyBOSJ3QAD2MaFeiLCDrRTZrByt8c6xwulrGOpxx9mtJyCe=w1200" alt="Food after the 2025 trot">
-      </div>
-
-      <div class="year" data-year="2024">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczNA2zaAZ9WYFe6_lHBcEBRNDxaEujzj1FM9OOBoMqComFAwtEYm2Ph7lDcdcYCzB7Mvai_Ds6J81UqtE0Xc6_4q2Jm1YCAxzRwp4hVdvJcHMIPUyq4=w1200" alt="Start of the 2024 trot">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczNNl9XCZaWt9RZFq6-ZUTTXOKXKM0UrAF1sIq2bnvPn_4QFuQUx7pQPrlxjPOOAwJAcoUhkKJihjiMBAVADC3EMAET95RrbIyUZvpOK3k4IKgqq9vA=w1200" alt="Runners in 2024">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczNKmWKJHNzRZHcv16yWMS_8iFi__VYLL4VTxDJS5Rh_JIPSsDNinDBNrVVL1t0miIKWjF6jXPcx6nsMwQYd6trXqXEkP2v-faUNSGPq2HFIJ4VaOSg=w1200" alt="PEER Teens group photo, 2024">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczOXLqPjZsjATxo9H_srJI490wRjgixCZQyF5XfLdDGMBPSV4UQJdRovgW-2loa6oAVXYL0hQDub43n8n9pirOnF4vh674CgO5S6wN9lmK82i3_rECk=w1200" alt="Everyone together after the 2024 trot">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczOx2i35tNRPvzTmjgYcHJmvnvDA4zle1heHL5Zx_OBgA34udD8ROYqyfDS5jKsilN584uS3hS-yAHI9Jgbgh8nWeBgwtHnGyGHbzjaS4zgWNSGtZvw=w1200" alt="Getting ready in 2024">
-      </div>
-
-      <div class="year" data-year="2023">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczMrXi4AtOEqnpHsOSexeHZmHCEKfqZPsCewOiccBgyk_UO2yeyweySqcQ6TFv4F7cIHNspxOad0Fy7eiTZIbO_8J4CRWrbYD-NPZ8yP5sy4Hr-JhhA=w1200" alt="Trotters by the water, 2023">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczOuYoVPwFnKPh_KrslDWXfceO7zvgJquscOqdpKsbZezcmoVFBdeVZRnfazHhgizP5gAwCKyTsBmuxM33DoRbHXQkY6uEu7ivETc6LqY1xT624Q2lig=w1200" alt="Group on the 2023 route">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczN4ih0VQLTeoRVzb2Y2G788hk4T4mDLx5bEZ3mldpG-1nfL0-U2_3GHbo0IrhNFBfqUz4OdakSaxdH4wC6m0kiUNTz8uf0tPwgpHkHocxYpXrK_Ngw=w1200" alt="Walking in 2023">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczNtuaDqhSTIA0ihkKTfpc5SIChwvQneBA-qIMGDlEzUjNSnnBcf9yauOgfIhrlj-VTg54CiZqR6d_5QvvPtsvLWyu-VxGI5-mNGpjRa50cbuLoMb8kn=w1200" alt="Group photo indoors, 2023">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczOFaKT_M4WuhVcc6A-X0vjrCBXuirxc0EpFEBrNMlBwfVNIB7oxxal53wJDfFBOjlheBKwYUJq9GuFokG9IeQ6n8jOlQg7boQVn_m8VR8RePO1tlBtn=w1200" alt="PEER Teens after the 2023 trot">
-        <img src="https://lh3.googleusercontent.com/pw/AP1GczMAMZO3DgB14XsT9b6Cp45anhl8w9PATvtMtcdtH20BDsqzgjUzTlYf55s_6kSbXyV9awyx0y-hFcy7WE0BHcvoezV0GELoUsop_TGTZuWkBbO2wL4=w1200" alt="By the shore, 2023">
-      </div>
-
-      <div class="year" data-year="2022">
-        <img src="https://lh3.googleusercontent.com/d/1F2P88xiWmCFBoC1ebnhTxQQLLqELzIuw=w1200" alt="Runners in 2022">
-        <img src="https://lh3.googleusercontent.com/d/1-TORJUUkoHtlDwL4-nIexQ8N4yCJWYAN=w1200" alt="A runner in 2022">
-        <img src="https://lh3.googleusercontent.com/d/1w5hgRiZOtUpWGapIuDSBk4DrGhmxxd5m=w1200" alt="Getting together indoors, 2022">
-        <img src="https://lh3.googleusercontent.com/d/1HTT66AkdZKVrdromZuASSXLztr6xJtFG=w1200" alt="Medals from 2022">
-      </div>
-
-    </section>
-
-
-    <!-- ===================== SPONSORS (edit here) ===================== -->
-    <!-- When stores say yes, replace the "coming soon" line with a list like:
-         <ul>
-           <li>Market Basket (Arlington)</li>
-           <li>Whole Foods (Cambridge)</li>
-         </ul>
-    -->
-    <section id="sponsors">
-      <h2>Thank you to our sponsors</h2>
-      <p>Local stores are helping us provide food and drinks for everyone at the Turkey Trot.</p>
-      <p>Sponsors coming soon!</p>
-    </section>
-
-
-    <!-- ===================== ABOUT ===================== -->
-    <section id="about" style="border-bottom: none;">
-      <h2>About PEER Teens</h2>
-      <p>PEER Teens is a group of young people who want to do good through outreach projects. We're part of a larger network of teens around the world, under PEER Servants.</p>
-      <p>
-        <a class="button green" href="https://sites.google.com/view/pt-usa/home" target="_blank">PEER Teens USA website</a>
-        <a class="button green" href="https://peerservants.org/" target="_blank">PEER Servants website</a>
-      </p>
-    </section>
-
-    <!-- ===================== DONATE REMINDER ===================== -->
-    <div class="donate-reminder">
-      <h2>Can't trot this year? You can still help.</h2>
-      <p>Your donation supports food and water projects with PEER Servants partners around the world.</p>
-      <p>Visit the project guide to learn about the eight causes and choose where your gift should go.</p>
-      <a class="button donate-link" href="projects.html">Explore projects &amp; donate</a>
-    </div>
 
   </div>
 
   <footer>
     <div class="page">
-      <div>
-        <a href="https://sites.google.com/view/pt-usa/home" target="_blank">PEER Teens USA</a>
-        <a href="https://peerservants.org/" target="_blank">PEER Servants</a>
-      </div>
-      <button class="share-button" id="share">Share this page</button>
+      <a href="https://sites.google.com/view/pt-usa/home" target="_blank" rel="noopener">PEER Teens USA</a>
+      <a href="https://peerservants.org/" target="_blank" rel="noopener">PEER Servants</a>
     </div>
   </footer>
 
-
-  <!-- Reads manually updated daily fundraising totals from progress.json. -->
   <script src="progress-data.js"></script>
   <script>
     (function () {
-      var names = {
-        p1: "Solarized Clean Water Supply",
-        p2: "Project Cacao",
-        p3: "FAITH Springs",
-        p4: "Clean Milk Production",
-        p5: "Improve Dairy Cow Nutrition",
-        p6: "Water for Dignity",
-        p7: "Goat Community Initiative",
-        p8: "Nutritional Supplements for Children"
+      var projects = {
+        p1: { country: "Philippines", name: "Solarized Clean Water Supply" },
+        p2: { country: "Philippines", name: "Project Cacao" },
+        p3: { country: "Philippines", name: "FAITH Springs - Community Water Infrastructure" },
+        p4: { country: "Sri Lanka", name: "Clean Milk Production" },
+        p5: { country: "Sri Lanka", name: "Improve Dairy Cow Nutrition" },
+        p6: { country: "South Sudan", name: "Water for Dignity" },
+        p7: { country: "South Sudan", name: "Goat Community Initiative" },
+        p8: { country: "Guatemala", name: "Nutritional Supplements Addressing Child Malnutrition" }
       };
       function money(value) {
-        return "$" + Number(value).toLocaleString("en-US");
+        return "$" + Math.round(Number(value)).toLocaleString("en-US");
+      }
+      function isAmount(value) {
+        return typeof value === "number" && isFinite(value);
+      }
+      function percentOf(raised, goal) {
+        return isAmount(raised) && goal ? Math.round(raised / goal * 100) : 0;
       }
       function setMeter(bar, marker, raised, goal) {
-        var amount = typeof raised === "number" && isFinite(raised) ? Math.max(0, raised) : null;
-        var percent = amount === null || !goal ? 0 : Math.min(100, amount / goal * 100);
+        var percent = isAmount(raised) && goal ? Math.min(100, Math.max(0, raised) / goal * 100) : 0;
         bar.style.width = percent + "%";
         bar.classList.toggle("is-near-end", percent >= 99);
         marker.style.left = percent + "%";
-        return amount === null ? "Raised: not posted yet" : "Raised: " + money(amount);
+        bar.parentElement.setAttribute("aria-valuenow", String(isAmount(raised) ? Math.min(goal, raised) : 0));
       }
+
       window.loadTurkeyTrotProgress()
         .then(function (data) {
           var overall = data.overall || {};
-          var overallBar = document.getElementById("overall-bar");
-          var overallMarker = document.getElementById("overall-marker");
           var overallGoal = overall.goal || 14694;
-          document.getElementById("overall-progress-text").textContent =
-            setMeter(overallBar, overallMarker, overall.raised, overallGoal);
-          overallBar.parentElement.setAttribute("aria-valuenow",
-            String(typeof overall.raised === "number" ? Math.min(overallGoal, overall.raised) : 0));
+          if (isAmount(overall.raised)) {
+            document.getElementById("overall-total").textContent = money(overall.raised);
+            document.getElementById("overall-sub").textContent =
+              percentOf(overall.raised, overallGoal) + "% of the " + money(overallGoal) + " goal";
+          } else {
+            document.getElementById("overall-sub").textContent = "Results not posted yet";
+          }
+          setMeter(document.getElementById("overall-bar"), document.getElementById("overall-marker"),
+            overall.raised, overallGoal);
 
           var container = document.getElementById("project-progress-list");
-          Object.keys(names).forEach(function (key) {
+          Object.keys(projects).forEach(function (key) {
             var item = (data.projects || {})[key] || {};
             var goal = item.goal || 0;
             var row = document.createElement("div");
             row.className = "project-meter";
+
+            var country = document.createElement("div");
+            country.className = "country";
+            country.textContent = projects[key].country;
+            row.appendChild(country);
+
             var title = document.createElement("h3");
-            title.textContent = names[key];
+            title.textContent = projects[key].name;
             row.appendChild(title);
 
             var outer = document.createElement("div");
             outer.className = "progress-outer";
             outer.setAttribute("role", "progressbar");
-            outer.setAttribute("aria-label", names[key]);
+            outer.setAttribute("aria-label", projects[key].name);
             outer.setAttribute("aria-valuemin", "0");
             outer.setAttribute("aria-valuemax", String(goal));
-            outer.setAttribute("aria-valuenow", "0");
             var inner = document.createElement("div");
             inner.className = "progress-inner";
             var marker = document.createElement("span");
@@ -386,163 +196,26 @@
             outer.appendChild(inner);
             outer.appendChild(marker);
             row.appendChild(outer);
+            setMeter(inner, marker, item.raised, goal);
 
             var labels = document.createElement("div");
             labels.className = "bar-labels";
             var raisedLabel = document.createElement("span");
-            raisedLabel.textContent = setMeter(inner, marker, item.raised, goal);
+            raisedLabel.textContent = isAmount(item.raised)
+              ? "Raised: " + money(item.raised) + " (" + percentOf(item.raised, goal) + "%)"
+              : "Raised: not posted";
             var goalLabel = document.createElement("span");
             goalLabel.textContent = "Goal: " + money(goal);
             labels.appendChild(raisedLabel);
             labels.appendChild(goalLabel);
-            outer.setAttribute("aria-valuenow",
-              String(typeof item.raised === "number" ? Math.min(goal, item.raised) : 0));
             row.appendChild(labels);
             container.appendChild(row);
           });
         })
         .catch(function () {
-          document.getElementById("overall-progress-text").textContent = "Raised: not posted yet";
+          document.getElementById("overall-sub").textContent = "Results could not be loaded. Please try again later.";
         });
     })();
-  </script>
-
-  <!-- Turns the Donate buttons on once DONATION_PAGE is filled in. No need to edit. -->
-  <script>
-    var donateLinks = document.querySelectorAll(".donate-link");
-    var soonNotes = document.querySelectorAll(".donate-soon");
-    for (var i = 0; i < donateLinks.length; i++) {
-      var link = donateLinks[i];
-      if (DONATION_PAGE) {
-        link.href = DONATION_PAGE;
-      } else {
-        link.removeAttribute("href");
-        link.removeAttribute("target");
-        link.style.color = "inherit";
-        if (link.classList.contains("button")) {
-          link.textContent = "Donations open soon";
-          link.classList.add("soon");
-        }
-      }
-    }
-    if (DONATION_PAGE) {
-      for (var j = 0; j < soonNotes.length; j++) soonNotes[j].style.display = "none";
-    }
-  </script>
-
-  <!-- Countdown to the event and the "Share this page" button. -->
-  <script>
-    // Countdown: change this date if the event moves
-    var EVENT_DATE = new Date(2026, 10, 28);   // months start at 0, so 10 = November
-
-    var today = new Date();
-    today.setHours(0, 0, 0, 0);
-    var daysLeft = Math.round((EVENT_DATE - today) / (1000 * 60 * 60 * 24));
-    var countdown = document.getElementById("countdown");
-    if (daysLeft > 1) countdown.textContent = daysLeft + " days until the Turkey Trot!";
-    else if (daysLeft === 1) countdown.textContent = "The Turkey Trot is tomorrow!";
-    else if (daysLeft === 0) countdown.textContent = "The Turkey Trot is today!";
-    else countdown.textContent = "Thank you to everyone who trotted and donated!";
-
-    // Share button: opens the phone's share menu, or copies the link on a computer
-    document.getElementById("share").onclick = function () {
-      var button = this;
-      var link = "https://turkeytrot.peerteens.workers.dev/";
-      if (navigator.share) {
-        navigator.share({ title: "PEER Teens USA Turkey Trot 2026", text: "Join or support the PEER Teens USA Turkey Trot!", url: link });
-      } else if (navigator.clipboard) {
-        navigator.clipboard.writeText(link).then(function () {
-          button.textContent = "Link copied!";
-          setTimeout(function () { button.textContent = "Share this page"; }, 2000);
-        }).catch(function () {
-          prompt("Copy this link:", link);
-        });
-      } else {
-        prompt("Copy this link:", link);
-      }
-    };
-  </script>
-
-  <!-- Runs the photo carousel. No need to edit. -->
-  <script>
-    var years = document.querySelectorAll(".year");
-    var yearBar = document.getElementById("year-bar");
-    var slide = document.getElementById("slide");
-    var photos = [];
-    var current = 0;
-    var currentYear = 0;
-    var SECONDS_PER_PHOTO = 5;   // how long each photo stays up
-    var timer;
-
-    function showPhoto() {
-      var photo = photos[current];
-      slide.src = photo.src;
-      slide.alt = photo.alt;
-      document.getElementById("slide-link").href = photo.src.replace("=w1200", "=w2000");
-      document.getElementById("counter").textContent = (current + 1) + " / " + photos.length;
-    }
-
-    function pickYear(index) {
-      currentYear = index;
-      photos = years[index].querySelectorAll("img");
-      current = 0;
-      var buttons = yearBar.querySelectorAll("button");
-      for (var i = 0; i < buttons.length; i++) {
-        buttons[i].className = (i === index) ? "selected" : "";
-      }
-      showPhoto();
-    }
-
-    function move(step) {
-      current = (current + step + photos.length) % photos.length;
-      showPhoto();
-    }
-
-    // Auto-advance: next photo, and on to the next year after the last one
-    function autoNext() {
-      if (current === photos.length - 1) {
-        pickYear((currentYear + 1) % years.length);
-      } else {
-        move(1);
-      }
-    }
-    function restartTimer() {
-      clearInterval(timer);
-      timer = setInterval(autoNext, SECONDS_PER_PHOTO * 1000);
-    }
-
-    // One button per year
-    for (var i = 0; i < years.length; i++) {
-      var button = document.createElement("button");
-      button.textContent = years[i].getAttribute("data-year");
-      button.onclick = (function (n) { return function () { pickYear(n); restartTimer(); }; })(i);
-      yearBar.appendChild(button);
-    }
-
-    document.getElementById("prev").onclick = function () { move(-1); restartTimer(); };
-    document.getElementById("next").onclick = function () { move(1); restartTimer(); };
-
-    // Keyboard arrows
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "ArrowLeft") { move(-1); restartTimer(); }
-      if (e.key === "ArrowRight") { move(1); restartTimer(); }
-    });
-
-    // Swipe on phones
-    var touchStartX = 0;
-    slide.addEventListener("touchstart", function (e) { touchStartX = e.touches[0].clientX; });
-    slide.addEventListener("touchend", function (e) {
-      var distance = e.changedTouches[0].clientX - touchStartX;
-      if (Math.abs(distance) > 40) { move(distance < 0 ? 1 : -1); restartTimer(); }
-    });
-
-    // Pause while the mouse is over the photo
-    var slideArea = document.querySelector(".slide-area");
-    slideArea.addEventListener("mouseenter", function () { clearInterval(timer); });
-    slideArea.addEventListener("mouseleave", restartTimer);
-
-    pickYear(0);
-    restartTimer();
   </script>
 
 </body>

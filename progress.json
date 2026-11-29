@@ -1,41 +1,17 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-11-28",
   "overall": {
-    "raised": 1200,
+    "raised": 5731.93,
     "goal": 14694
   },
   "projects": {
-    "p1": {
-      "raised": 150,
-      "goal": 1914
-    },
-    "p2": {
-      "raised": 150,
-      "goal": 2420
-    },
-    "p3": {
-      "raised": 150,
-      "goal": 2000
-    },
-    "p4": {
-      "raised": 150,
-      "goal": 1960
-    },
-    "p5": {
-      "raised": 150,
-      "goal": 900
-    },
-    "p6": {
-      "raised": 150,
-      "goal": 2000
-    },
-    "p7": {
-      "raised": 150,
-      "goal": 1500
-    },
-    "p8": {
-      "raised": 150,
-      "goal": 2000
-    }
+    "p1": { "raised": 566, "goal": 1914 },
+    "p2": { "raised": 566, "goal": 2420 },
+    "p3": { "raised": 663, "goal": 2000 },
+    "p4": { "raised": 916, "goal": 1960 },
+    "p5": { "raised": 566, "goal": 900 },
+    "p6": { "raised": 971, "goal": 2000 },
+    "p7": { "raised": 816, "goal": 1500 },
+    "p8": { "raised": 668, "goal": 2000 }
   }
 }
