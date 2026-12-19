@@ -209,7 +209,8 @@
   }
 
   function loadJsonFallback() {
-    return fetch("progress.json?ts=" + Date.now(), { cache: "no-store" }).then(function (response) {
+    var jsonUrl = window.TURKEY_TROT_PROGRESS_JSON || "progress.json";
+    return fetch(jsonUrl + "?ts=" + Date.now(), { cache: "no-store" }).then(function (response) {
       if (!response.ok) throw new Error("Could not load progress.json.");
       return response.json();
     });
